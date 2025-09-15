@@ -1,0 +1,201 @@
+Order ID,Order Date,Customer Name,City,Product Info,Price,Quantity,Shipping Date
+f6722f25-3aac-48b4-ad00-565568085bd0,09-01-2025,Brandon Greene,LA,Shirt - Clothing,NA,,
+4708dace-5f9f-44c9-a5de-33744071e8a9,2024-03-11,Debra Murphy,LA,Shoes - Apparel,1493.46,3.0,14-03-2024
+2b4bb345-8c7d-4323-8fc9-6666d92c2812,"May 12, 2024",Diane Knight,San Francisco,Shirt - Clothing,1858.36,3.0,"May 18, 2024"
+96fc6afd-d9f8-4020-ae5c-9d14fbd190e7,2024-12-05,Alexandra Sharp,san francisco,TV - Electronics,1524.0,3.0,
+b2ed6622-0688-4a5f-ae9f-3cda8bd043fd,2024-01-20,Michael Simpson,san francisco,Shirt - Clothing,183.23,2.0,2024-01-29
+730b8f8e-f6b6-4d69-9ead-3961bead78f4,13-03-2025,Jonathan Bray,LA,Laptop - Electronics,,,
+279ccb64-f197-42b1-93c6-bbfc1c70a755,"Dec 06, 2023",Brenda Jackson,New York,Laptop - Electronics,,3.0,
+3cabaa96-f303-4e6c-b28a-e7a835ad0bb5,23-05-2024,Tyler Smith,san francisco,Laptop - Electronics,,,"Jun 01, 2024"
+7e29f16b-4ce0-45cc-9416-2462ea08ab4e,"Aug 28, 2024",Lee Farmer,new york,Shoes - Apparel,NA,,
+96b3390c-ba0b-4e98-8025-b41f11ab46b2,"Sep 22, 2024",Kelsey Nelson,LA,Shoes - Apparel,,1.0,2024-09-26
+df6be4bd-e9fc-47f7-a144-fedd0bd62795,2024-11-24,William Bates,san francisco,Laptop - Electronics,,2.0,
+9a52c6f2-ffde-4682-ada7-118c491010b6,2024-02-16,Craig Mccormick,san francisco,Shirt - Clothing,NA,,"Feb 24, 2024"
+57e92f29-9355-4e5e-9053-90847d782b8a,"Jan 26, 2024",Holly Thompson,San Francisco,Laptop - Electronics,,,05-02-2024
+a8f09c17-42fa-49d7-8133-f0f0510dc5ce,"Jul 15, 2024",Brandi James,New York,Laptop - Electronics,1274.41,,"Jul 22, 2024"
+b91dec92-380c-4ada-929d-e6eb8c203c5b,"Jun 27, 2024",Kathryn Carter,san francisco,Laptop - Electronics,,,
+3be3fb24-e1a0-4f78-ba92-57ba3d9e0b4f,"Feb 09, 2024",Sean Maldonado,LA,Shirt - Clothing,,1.0,"Feb 18, 2024"
+f3b255fa-422a-443b-8835-19e489d1a30d,03-11-2023,Mary Williams,new york,Laptop - Electronics,NA,2.0,
+e397d03b-e0cb-4f71-8686-6a50b1e2e644,2025-01-12,Crystal Stewart,Los Angeles,Laptop - Electronics,,2.0,
+faf684f0-90ab-409a-b960-c6ce375fcd76,26-09-2024,David Stewart,new york,Laptop - Electronics,,,2024-10-06
+9c39b0c4-59b3-4625-bbc6-52af8b51d02b,"Sep 12, 2024",Andrew West,New York,TV - Electronics,NA,1.0,"Sep 17, 2024"
+ca8dc38b-d5c6-46e3-808b-1eec7575fbaf,08-02-2024,Tyrone Hudson,New York,Shoes - Apparel,,3.0,18-02-2024
+fea38125-f5ea-4bb8-aea4-6a7322c581df,27-11-2023,Clinton Garcia,Los Angeles,TV - Electronics,973.86,1.0,
+04cedd99-089e-466f-947c-7f225e160d22,17-10-2023,James Wagner,LA,Laptop - Electronics,,,"Oct 25, 2023"
+84198765-744c-4feb-81a6-b41902bc3562,"Oct 20, 2024",George Aguilar,San Francisco,TV - Electronics,1429.91,1.0,
+c70b4de6-6f94-4d48-8d9e-b5ee78d57b3d,04-10-2024,Valerie Knight,San Francisco,Shoes - Apparel,NA,,2024-10-08
+0ab5f4a7-7a97-4165-9a1c-052ab3713883,"Oct 14, 2024",Kenneth Bender,Los Angeles,Laptop - Electronics,,3.0,
+55ae7414-4946-47ff-bc87-d95fe6ee9321,02-06-2024,Wendy Sanders,LA,Shoes - Apparel,,2.0,
+190d7341-4bcf-4ea1-a82d-04e0e8ba3d3a,"Mar 20, 2024",Jeffrey Horn,San Francisco,Shoes - Apparel,,2.0,25-03-2024
+43f590fc-5ce8-46f4-9af0-cf59ff866af0,2024-04-12,Ernest Scott MD,Los Angeles,Shoes - Apparel,,3.0,"Apr 18, 2024"
+07569a48-fa7a-40db-876b-243360a41abd,"Jul 27, 2023",Pamela Hanson,Los Angeles,Laptop - Electronics,,2.0,2023-07-28
+679c7ffa-9003-4203-bb2d-c18bd91ea136,10-01-2024,Daniel Drake,san francisco,Shirt - Clothing,433.74,,17-01-2024
+7e1abb1d-788b-47a8-a2f3-fac7aa71b9d4,14-01-2024,Ryan Russell,san francisco,Laptop - Electronics,NA,,
+28b5d98f-831b-4a09-a07e-bdf08f202a7f,2023-09-29,Julie Robinson,LA,Shirt - Clothing,,3.0,
+7a9f8a4d-8cec-4772-b2a2-d61aa24a1b3b,11-05-2024,Charles Bradford,Los Angeles,Laptop - Electronics,1885.73,2.0,18-05-2024
+c4738057-c1d4-447c-828c-a8daabbcf349,21-08-2023,Paul Jacobs,San Francisco,Laptop - Electronics,,,23-08-2023
+7ac15669-c8a1-4a31-a668-962a72030206,"Apr 15, 2025",Craig Thornton,Los Angeles,Laptop - Electronics,NA,,2025-04-22
+ea25c73f-ea9e-4197-ac4a-150e8d64adb0,22-06-2024,Danielle Dudley,New York,Shirt - Clothing,,1.0,2024-06-23
+6168f0ad-2562-41ae-a7b3-665bdfa38072,2024-02-13,Daniel Johnson,new york,Shoes - Apparel,NA,3.0,2024-02-14
+05929989-2a9e-4044-96f8-6122b0416a12,"Jul 30, 2023",Michael Thomas,San Francisco,Shoes - Apparel,,1.0,
+9866cf25-f365-4724-862c-4bc6541e4bf5,"Jun 12, 2024",Ralph Scott,new york,Shoes - Apparel,,2.0,
+3568c2d7-b516-4ff3-a749-5157e937dcac,30-10-2024,Susan Ochoa,LA,TV - Electronics,,3.0,
+8f9e670a-3f63-4960-94a0-a36b8786ae8d,"Nov 14, 2023",Richard Henderson,san francisco,TV - Electronics,,3.0,
+c0294c88-506a-4c79-84fc-828c3a7dfc72,"Aug 30, 2024",George Hall,san francisco,Shoes - Apparel,,1.0,06-09-2024
+3bbb08f8-bf28-4255-bb36-ac81f8997709,"Feb 02, 2024",Sabrina Reynolds,New York,TV - Electronics,1083.37,,
+939af504-a2f2-422a-956b-734902be9e56,22-10-2024,John Jarvis,San Francisco,Shirt - Clothing,630.42,2.0,27-10-2024
+1e1c1b76-5605-4f4a-95b6-eea43d89bf30,"Jul 29, 2024",Sheri Rice,Los Angeles,Shoes - Apparel,1698.82,2.0,04-08-2024
+54f0f792-f939-40c6-be3b-44db7d21bdbf,2024-02-27,Kelly Gilbert,New York,Shoes - Apparel,,1.0,"Mar 06, 2024"
+696b9d81-5de3-4e78-9412-f8656c316c0b,18-11-2024,Randall Johnson,New York,Laptop - Electronics,NA,,2024-11-20
+cbc96d59-9065-4d29-91b5-4371d6630191,"Dec 07, 2023",Mark Hunter,Los Angeles,TV - Electronics,73.52,3.0,2023-12-10
+8de589f7-9ad0-4666-9dc9-c74cafa3a6c3,"Mar 27, 2025",Anna Hill,new york,Shirt - Clothing,1340.62,1.0,
+83f020c6-3e97-47ad-94a5-8c65aff4abaf,"Jan 26, 2024",Mark Gonzalez,Los Angeles,Laptop - Electronics,NA,1.0,31-01-2024
+692be930-b1fd-4910-8964-f931055f8141,2024-01-20,Alice Mcdowell,New York,TV - Electronics,NA,3.0,2024-01-26
+aee30c9e-7540-4f00-8a9a-c0fb81733bf4,2024-02-08,Dustin Rodriguez,san francisco,TV - Electronics,NA,3.0,17-02-2024
+07905767-9d41-4c63-a4be-f1d91c1c8cf8,06-09-2023,Jacob Decker,LA,Shoes - Apparel,296.54,2.0,"Sep 14, 2023"
+c312896a-339a-4c86-846a-5076bde5d8f4,"Feb 25, 2025",Regina Thompson,New York,Laptop - Electronics,NA,,
+48b4a033-bf5a-4a3a-877a-8d63aa823bf1,19-07-2023,Alyssa Mckinney,LA,Shoes - Apparel,1337.12,3.0,
+2008f1d6-e991-401d-8c49-efa4c87c9bab,22-01-2024,Jeffery Torres,San Francisco,Shoes - Apparel,NA,3.0,2024-02-01
+f26ae6a1-06a9-41e4-83cf-71c26c8bd4ee,"Nov 30, 2024",Alexander White,LA,TV - Electronics,NA,,03-12-2024
+e9d06ae2-ceeb-4e0f-aad8-82d62387f556,"Oct 15, 2024",Robert Powers,LA,Shirt - Clothing,NA,3.0,"Oct 21, 2024"
+29e82b3b-d156-4045-b911-69563a81c812,"Feb 07, 2024",Laurie Ryan,New York,Laptop - Electronics,,,"Feb 13, 2024"
+c5a1909a-5405-4735-9262-3d019d49c597,2023-10-27,Samantha Peters,San Francisco,Shoes - Apparel,,1.0,29-10-2023
+c11031c9-9875-4461-9811-f8d58d6d2270,"Sep 11, 2023",Richard Lewis,LA,Shoes - Apparel,NA,,12-09-2023
+21f7a8e2-bac5-46e2-94bd-4745688427c2,2024-07-01,Sandra Garcia,new york,Laptop - Electronics,,2.0,11-07-2024
+bf544f50-c403-492f-a07d-127a5fba59e4,"Oct 07, 2023",Angela Smith,New York,TV - Electronics,670.39,1.0,"Oct 10, 2023"
+6150f0a2-d19f-4b13-ba26-f37b213447d5,"Dec 27, 2023",Katherine Bolton,Los Angeles,Shoes - Apparel,,,
+bd8537f8-ab63-4761-8e2f-86bb5e4c4cd9,2024-09-27,Jennifer Robertson,san francisco,Shoes - Apparel,330.74,2.0,2024-09-29
+7d7c054f-e56a-4740-9775-27d43230197b,2024-06-17,Mia Ryan,new york,Shirt - Clothing,514.5,3.0,2024-06-21
+a7de98b7-f2e0-4a89-8682-157178f967e8,"May 29, 2023",Terry Craig,San Francisco,Shirt - Clothing,NA,3.0,"Jun 04, 2023"
+30b4b199-ef95-48be-a787-6fe0f5b25c34,2023-08-03,Joseph Ponce,new york,Shirt - Clothing,NA,3.0,07-08-2023
+fd05ba26-5430-4c6d-be3f-69d70519bf88,2023-05-21,Bonnie Kemp,new york,TV - Electronics,NA,,2023-05-22
+c49f6163-828f-470b-b47e-be8d045018df,"Oct 02, 2023",Anthony Atkins,Los Angeles,Shoes - Apparel,NA,3.0,"Oct 10, 2023"
+7cc4a218-b7e6-4580-aebb-7c2b9a28f9aa,"Mar 06, 2025",Mackenzie Arroyo,new york,Laptop - Electronics,962.79,3.0,"Mar 13, 2025"
+83bd9622-8943-41bd-9f74-73b1a29e85cf,2024-10-12,Jonathan Pierce,san francisco,Shirt - Clothing,1358.38,3.0,2024-10-18
+96b4307c-0d2a-4fdb-8da0-a18196f327e9,"Aug 08, 2023",Jonathan Cohen,new york,TV - Electronics,536.77,1.0,2023-08-11
+d1802c25-b0ac-41b0-87dc-46f7d6927105,"Nov 06, 2024",Cassandra Price,new york,Shoes - Apparel,,3.0,
+0b5aa269-c156-4998-b0fd-5770deb4a930,20-01-2024,Rachel White,new york,Laptop - Electronics,,3.0,27-01-2024
+41d3a765-623f-403f-9762-5a3b9e47bc8f,2024-04-14,Patricia Harrington,Los Angeles,Laptop - Electronics,,3.0,
+f30256f0-ea32-48c3-9ca8-5d8a15c82172,03-10-2023,Julia Koch,New York,TV - Electronics,NA,,2023-10-12
+ddfc4253-7588-4461-aede-86c253ee67d1,15-06-2024,Melissa Mitchell,LA,Shirt - Clothing,NA,,"Jun 21, 2024"
+d548a8e1-97d7-466d-b72a-5cbf3acf6100,14-05-2024,Michael Buckley,LA,Shoes - Apparel,648.53,,
+c19b6e2c-515b-457c-8bdb-0c1848bb72cc,"Jul 07, 2023",Sherri Thompson,san francisco,Shoes - Apparel,,,2023-07-17
+f47a0575-77de-4f61-b75b-162869685a90,"Jul 17, 2024",Dalton Bird,LA,Shirt - Clothing,,2.0,"Jul 23, 2024"
+8499fc5c-36e0-4145-bc79-a7fdc389dc25,08-02-2025,Jordan Patel,San Francisco,TV - Electronics,,2.0,10-02-2025
+ca699631-19fe-4c15-a56f-ca454d3c9fd7,26-02-2024,William Rodriguez,san francisco,Laptop - Electronics,1848.62,2.0,01-03-2024
+3181e216-d506-4a9d-a795-a803ec88810f,"Feb 19, 2024",Tommy King,New York,TV - Electronics,334.02,,
+3701475b-e693-48f7-8efd-5b1cd2afa63b,01-04-2025,Erin Baldwin,LA,TV - Electronics,666.23,3.0,
+fec69fd4-b706-4e26-8b85-92bfcf5afdf4,19-08-2023,Donald Green,san francisco,TV - Electronics,,,
+36912f92-a092-4bb8-8ede-5b6062e41921,2024-09-30,Betty Williamson,new york,Laptop - Electronics,591.5,3.0,
+bc0cb94a-0b86-4f8c-bb4a-c5678128a4e4,25-03-2025,Mary Morrison MD,new york,Shoes - Apparel,1387.11,3.0,"Apr 01, 2025"
+7cd49ce8-2a43-4c58-a88a-daf3da97c615,"Sep 26, 2023",Kristopher Martinez,new york,Shirt - Clothing,NA,3.0,27-09-2023
+5ee95e1b-0411-4f71-87eb-c91942170c50,"Jul 19, 2023",William Torres,san francisco,Shirt - Clothing,,,23-07-2023
+9e8ce676-054c-488f-b56f-04b484e6cbc9,2025-01-23,Monique Faulkner,LA,Laptop - Electronics,1204.2,,
+08448895-4809-4f57-9b32-44dcf6d7ae5d,04-01-2025,Brenda Davis,san francisco,Shirt - Clothing,NA,2.0,2025-01-07
+6b6e2d59-ce55-4a6c-95b7-d0c3b075ecac,2024-05-05,Rodney Villanueva,Los Angeles,TV - Electronics,NA,2.0,"May 13, 2024"
+5afdf7ac-181d-4128-938d-af0e8f77f6b1,11-08-2023,Emma Riley,New York,Laptop - Electronics,,2.0,
+1761027e-8e2b-4536-a711-b14ed5dbcb20,"Jun 07, 2023",Angela Russell,New York,TV - Electronics,NA,1.0,15-06-2023
+b82d1fe3-8fc0-47d1-a665-66d7ef6ee302,03-01-2025,Stephanie Daugherty,Los Angeles,Shoes - Apparel,,2.0,2025-01-12
+c4f11285-4a04-4a34-85b5-313da893b7e6,"Jan 07, 2024",Heather Henderson,LA,Shirt - Clothing,980.47,1.0,2024-01-15
+d7a57343-b2ef-4c4b-8a66-ef0f1c4e83f3,14-03-2025,Jonathan Blake,new york,Shoes - Apparel,98.88,1.0,
+06fde30d-96c5-4a9f-b630-aa1bce263a49,"Oct 20, 2023",Kenneth Mckay,New York,TV - Electronics,,,28-10-2023
+6f558bda-887c-4ffb-8aa1-e9d28af2bf79,19-09-2023,Amanda Hernandez,New York,Laptop - Electronics,1879.6,1.0,2023-09-25
+7e968a3b-b031-4e9e-afa4-420b0237e26b,2023-08-29,Robert Reid,San Francisco,Shoes - Apparel,NA,1.0,"Sep 02, 2023"
+19513dcf-7b07-41b1-b4fb-cd4007343ba7,10-09-2024,Michael Anderson,New York,Shirt - Clothing,NA,,2024-09-14
+8a9c51d2-c8d3-4ce8-8baf-8f61040fe24d,2023-12-16,Brian Wallace,San Francisco,TV - Electronics,926.08,1.0,19-12-2023
+10d387f7-9723-40f1-9aae-7e7703d1fd1d,"Oct 27, 2023",Justin Williamson,New York,Shoes - Apparel,,1.0,2023-10-28
+adde3d00-d1cc-4148-a49c-8e21a18cf40b,2025-03-16,Steven Ellis,LA,Shoes - Apparel,,,24-03-2025
+c4c2fbdb-ed6c-4e12-a776-64abf7a22b9b,25-01-2025,Melissa Velez,san francisco,Shirt - Clothing,1143.81,3.0,2025-01-26
+df703019-7dfd-495f-8d9f-82b78c857445,"Jan 24, 2024",Mark Ortiz,Los Angeles,Laptop - Electronics,,3.0,
+c36d7c66-8a25-45da-95cd-c8610a31284a,"Jun 14, 2024",Brian Dixon,Los Angeles,Shoes - Apparel,,3.0,17-06-2024
+aaec2b65-52aa-49cb-8b45-dbba4f788431,2024-08-09,Kristen Woods,New York,TV - Electronics,1040.49,3.0,
+67c40f67-fffc-4358-98f7-65e9b0338243,10-11-2023,Karen Nelson,LA,TV - Electronics,,2.0,
+5478cba4-2d8a-4db5-9acf-fb0ef347f3d9,2024-01-06,Thomas Mclaughlin Jr.,Los Angeles,Laptop - Electronics,NA,3.0,14-01-2024
+78eba907-6bf0-48d0-a4fd-308bb16bdb2c,"Aug 13, 2024",John Hamilton,san francisco,Laptop - Electronics,NA,2.0,
+3fce9ad5-bcfd-4144-97a9-202284600fd8,23-05-2023,Nicole Wright,san francisco,TV - Electronics,1777.17,,
+a350c307-a4d6-42b7-ac3a-31035aa30d91,"May 28, 2024",Nicholas Clark,new york,Shirt - Clothing,NA,3.0,2024-05-30
+ef73498b-ba9a-4c02-a13a-aa8fba16b344,"Jun 19, 2023",John Watson,San Francisco,Shirt - Clothing,NA,3.0,2023-06-24
+82b4f235-b04e-4a13-8e4b-fb335cf2c5bb,29-03-2024,Rebecca Alvarez,San Francisco,Shoes - Apparel,470.96,3.0,2024-04-07
+1b096e8b-7a6b-46c7-88aa-e46fe56be0f1,2024-10-27,Donald Johnson,LA,Laptop - Electronics,NA,1.0,
+7242e89c-b687-43e5-aea7-db11c3284664,"Feb 16, 2024",Jessica Stewart,Los Angeles,TV - Electronics,NA,3.0,"Feb 22, 2024"
+53d1881d-8c60-4eca-887c-4278ee10e562,2024-02-12,Mr. Jorge Villarreal,LA,TV - Electronics,NA,,
+4d70cbcb-400c-4673-a5b8-964ad6a654fd,14-12-2024,Shaun Banks,LA,Shoes - Apparel,702.79,,2024-12-18
+b153c5be-04a4-4c45-a895-bca59b9ba947,25-07-2024,Tyler Sanchez,Los Angeles,Shoes - Apparel,,3.0,03-08-2024
+c0ec3f7c-0267-44ec-ae78-90bfaf90652c,"Feb 22, 2025",Jennifer Brown,new york,Laptop - Electronics,,1.0,2025-03-04
+9e570878-0ed6-410a-b21e-2fb054a84953,"Dec 24, 2023",Erika Graham,New York,TV - Electronics,NA,3.0,
+8e7ad042-7e43-41aa-a95b-f40ef1493f63,2025-02-10,Manuel Ramos,LA,Shirt - Clothing,1475.11,3.0,16-02-2025
+caa7e49d-e867-4c61-a122-3fa775d95cb1,2023-05-21,Maria Smith,New York,Laptop - Electronics,,3.0,"May 31, 2023"
+89614c61-0a85-4d38-b322-39c6fc4ecff5,"Oct 14, 2023",Elizabeth Reynolds,san francisco,Laptop - Electronics,1821.68,,
+4c7dc33a-7cdb-4db5-9542-fc3bcd82306e,"Aug 11, 2024",Mary Wagner,LA,Shirt - Clothing,68.34,2.0,16-08-2024
+23140921-ecfc-45d1-8671-8eb0e308a754,09-06-2024,Linda Smith,San Francisco,Shoes - Apparel,538.11,,
+dba881bb-6cd8-46e8-8050-0e2747e014d1,"Jul 26, 2024",Deanna Stewart,san francisco,Shirt - Clothing,NA,2.0,
+e9081619-88ab-44cc-a58c-aa0e62092dab,2024-06-10,Daniel Phillips,New York,Shoes - Apparel,,,16-06-2024
+adfe9416-2a9b-4236-891d-06d864acbe86,"Nov 23, 2024",Ryan Baxter,San Francisco,TV - Electronics,NA,1.0,2024-12-03
+579849b6-d0c3-42b8-8477-c2aa9e67dd58,17-02-2025,Francisco Nolan,San Francisco,Shoes - Apparel,174.32,,26-02-2025
+44545ad5-ed13-4399-bcfa-6bff63a434d4,"Jan 14, 2024",Connor Jenkins,Los Angeles,Laptop - Electronics,NA,,
+1b016ffb-7f50-41e3-92dc-810ddff60de0,2024-10-06,Donald Duran,San Francisco,Laptop - Electronics,NA,2.0,
+f5a0f4a2-80b3-4865-b208-512d4a5a313f,04-05-2025,Michael Johnson,San Francisco,Shoes - Apparel,NA,1.0,12-05-2025
+69599d2a-1a54-4734-b491-db62c8805985,"Oct 21, 2023",Frank Smith,New York,Laptop - Electronics,NA,2.0,
+fc48a19d-8654-4878-ad73-cc63859e4d8b,17-01-2025,Heather Scott,LA,Laptop - Electronics,331.06,1.0,
+cc436917-10bb-4d4a-b491-0830d31804a1,04-04-2025,Regina Cole,LA,TV - Electronics,76.57,,13-04-2025
+3763d659-9f8c-4088-a6d4-f97f3d7f665d,12-09-2023,Sarah Stanley,Los Angeles,TV - Electronics,NA,2.0,"Sep 19, 2023"
+b6341774-b5f6-4608-bcd6-375a51b4473e,"Jul 20, 2024",Madeline Snyder,new york,Shirt - Clothing,,,"Jul 29, 2024"
+3ad9d676-813b-41b6-8500-724bbebb96e7,"Jul 28, 2023",Sarah Baker,LA,Shoes - Apparel,,2.0,"Jul 29, 2023"
+330f9ea5-4efc-41f4-b7bb-f3fae92c4cd0,26-09-2023,Kathleen Casey,LA,Laptop - Electronics,,1.0,"Oct 01, 2023"
+caa9acac-e935-4f5c-8523-639c708fe63b,04-02-2025,Maria Turner,New York,Shoes - Apparel,NA,2.0,11-02-2025
+43d244f2-29ba-405e-a6af-c2d19a527a15,07-07-2024,Mariah Peterson,new york,Laptop - Electronics,NA,2.0,"Jul 12, 2024"
+e6f88f2a-3274-4042-aec1-371eaf255f61,2023-08-20,Amy Marshall,San Francisco,Shoes - Apparel,NA,1.0,
+afdb5270-3855-477c-b776-f083fbe38aa3,2024-12-01,Michael Levy,new york,Laptop - Electronics,NA,3.0,11-12-2024
+d5f20cd9-ddf7-4844-a220-46c701063d14,14-04-2024,Tiffany Cunningham,New York,Shirt - Clothing,,2.0,
+c82a611f-cd1b-43fe-bda3-c760aeae1420,2024-03-04,Christine Hunter,san francisco,Laptop - Electronics,1769.8,1.0,
+de156115-9db7-465b-8abf-27dc491419c8,2023-12-11,Rebecca Mann,LA,Laptop - Electronics,NA,2.0,15-12-2023
+ca8cab01-b7db-4f84-bd28-420ea45eefc1,"Jul 28, 2024",Veronica Terry,new york,Shirt - Clothing,,3.0,
+6ad5b0a0-34c1-476e-8c8d-3e57978bbcbe,28-02-2024,Dr. Gregory Hunt,Los Angeles,Laptop - Electronics,,3.0,"Feb 29, 2024"
+25b625fc-b0e6-4c40-8ab0-497da354e92a,"Feb 11, 2024",Amy Howell,San Francisco,Laptop - Electronics,1231.86,3.0,
+9ed7aae6-78ad-45c3-9fdf-37ea0da3984e,"Aug 16, 2023",Shane Moore,Los Angeles,TV - Electronics,NA,2.0,19-08-2023
+a92db253-b7c8-4d24-b5e7-147c7ce1fd12,"Sep 04, 2023",Casey Cooley,San Francisco,Laptop - Electronics,1118.16,2.0,
+2cd183d4-7beb-47ac-b085-11b0115e0cd3,2023-08-22,Elaine Leonard,Los Angeles,Shirt - Clothing,1564.13,1.0,2023-08-23
+31dd60a8-c0ff-42d8-ab41-1e789db7fb30,"Sep 22, 2023",Daniel Friedman,New York,TV - Electronics,NA,2.0,
+e5b7e0e7-c075-41dd-8352-1527ba0b1d70,14-09-2023,Linda Golden,San Francisco,Laptop - Electronics,,1.0,"Sep 24, 2023"
+9f353b27-c4f4-4da8-9ebd-2d6ad06dba33,2024-05-11,Jennifer Short,Los Angeles,Shoes - Apparel,NA,,16-05-2024
+a8ef99b1-387d-42a5-a631-6d1a180a68b4,"Jan 19, 2025",James Waller,San Francisco,TV - Electronics,,,25-01-2025
+5c5de1d8-46d4-43cc-8527-9a6228ea8c07,16-04-2025,Deanna Lopez,San Francisco,Shoes - Apparel,942.44,,
+fa8482ad-80f7-4b58-996e-af49aa82d599,01-04-2024,Clinton Snyder,Los Angeles,TV - Electronics,802.85,3.0,
+4b966730-3d40-48a6-bf90-68b52453459d,2023-11-28,Leah Wallace,san francisco,Shoes - Apparel,NA,3.0,06-12-2023
+3a0fb548-df95-4799-b3eb-9cac365ea0ad,10-03-2024,Holly Brown,San Francisco,Laptop - Electronics,1032.97,1.0,2024-03-18
+35d76796-5be9-4b46-91b0-f436d2da195c,2023-08-09,Jared Wilson,San Francisco,Shoes - Apparel,,,"Aug 16, 2023"
+478419f7-5d86-4d8c-98e4-bde71cb205b5,2024-03-25,Scott Lopez,san francisco,TV - Electronics,1935.61,1.0,29-03-2024
+76585b69-6bb8-4b43-afc9-951e05e68254,2025-04-25,Kimberly Watson,San Francisco,TV - Electronics,,1.0,2025-05-01
+8bcec291-168b-4fce-8233-289864181ba9,2024-12-12,Debra Lewis,san francisco,Shoes - Apparel,1245.91,2.0,"Dec 19, 2024"
+39fc508f-b8ea-4929-af4a-1080b07207e9,20-02-2024,Tammy Maxwell,LA,Laptop - Electronics,1170.92,2.0,2024-02-28
+2b265f60-b5e3-4990-86a8-b23b33760d7e,"Oct 21, 2023",Jason Young,new york,TV - Electronics,290.03,,2023-10-28
+04e41014-ee5d-4a9b-b8df-966066d6c45b,20-06-2024,Susan Kemp,san francisco,TV - Electronics,NA,2.0,25-06-2024
+c7c210cd-8b24-46f4-a812-1e0edd339907,2024-03-28,Casey Stevens,san francisco,TV - Electronics,706.69,2.0,"Mar 31, 2024"
+44bcabb6-d7ea-43ef-9f1b-237a6e9d899b,"Feb 07, 2024",Paige Ford,San Francisco,Shirt - Clothing,433.68,2.0,2024-02-15
+15c3e182-74b8-4e59-b6fb-98df1f29739a,16-07-2023,Claudia Gonzales,san francisco,Shirt - Clothing,123.97,2.0,
+6b425d88-0f56-42b3-9e15-c4c9bdc27db7,"Aug 27, 2023",Jennifer Leblanc,San Francisco,Shoes - Apparel,NA,1.0,
+41e60166-3b99-44c6-b761-beb1d893f533,"Mar 16, 2025",Amy Smith,New York,Laptop - Electronics,1934.48,2.0,
+b8a7d24a-88af-4e56-9b47-e64a58c2c8b0,2023-05-31,Lori Thompson,san francisco,Shoes - Apparel,NA,3.0,"Jun 08, 2023"
+9ee479c2-d235-4755-bc29-1a9ba2110684,2025-01-30,Tammy Barnes,san francisco,Laptop - Electronics,NA,3.0,2025-02-05
+5ee712d7-1a61-4cee-8043-47587b3b6559,17-12-2023,Mary Hill,Los Angeles,Shirt - Clothing,440.29,2.0,2023-12-21
+3e4d7427-b80f-4ffc-bc7d-9e16610fd55a,"Dec 26, 2023",Audrey Mcdonald,LA,Shoes - Apparel,1511.83,2.0,"Jan 04, 2024"
+75aca1b5-5cde-4a81-b725-a5608e5963a5,2024-01-07,Paul Romero Jr.,LA,Shirt - Clothing,,,2024-01-08
+b5efc838-9550-4d0d-a382-613adc74a1d3,"Jun 23, 2023",Alyssa Moore,New York,Shirt - Clothing,717.36,,"Jun 25, 2023"
+2c9ebd4b-682a-4408-a815-bf2a8b9cfbb7,15-02-2024,Joseph Ward,LA,Laptop - Electronics,1307.31,3.0,"Feb 18, 2024"
+b95ab6d9-38b7-4a15-bfac-22db2ac16d42,"Jun 21, 2024",Kevin Jacobs,San Francisco,Shirt - Clothing,,1.0,
+bef8412b-f8bf-4e4a-bbfe-d51b4529dd93,2023-06-12,John Martinez,LA,Shirt - Clothing,NA,2.0,2023-06-18
+b84cc98b-8138-4924-b4c5-f0f416f3856d,"Mar 06, 2024",Laura Hunter,New York,TV - Electronics,1983.46,,2024-03-15
+32867565-8af4-46eb-90b6-677b116b5880,02-01-2024,Kenneth Williams,Los Angeles,TV - Electronics,1877.23,,2024-01-12
+e8cc01cc-4bc1-4826-942c-7fa8bf197956,2023-12-01,Michelle Carroll DDS,New York,Shirt - Clothing,,3.0,"Dec 08, 2023"
+5a756881-2273-43ed-8142-712e8974c0bc,23-10-2024,Erika Hall,San Francisco,Laptop - Electronics,972.74,,24-10-2024
+54313c62-0e98-484a-868d-bd4ff0e88654,2024-04-19,Mr. Alejandro Torres,San Francisco,Shirt - Clothing,317.63,3.0,
+f10ca89d-919d-47c2-85d1-ebed9c8a339f,2024-09-29,Jeffrey Nichols,san francisco,Laptop - Electronics,NA,1.0,2024-10-08
+83ea5c67-f85f-4700-9d1e-f93c9e6144b3,"Oct 18, 2023",Tyler Floyd,san francisco,Laptop - Electronics,,3.0,"Oct 23, 2023"
+a01a29a7-6efd-412e-abc5-06697aaa790b,14-04-2024,Christine Scott,new york,Shoes - Apparel,,,2024-04-15
+a77133f8-8aba-4c69-a795-14f6da20d79c,"Dec 05, 2023",Henry Thompson,Los Angeles,Laptop - Electronics,380.8,,06-12-2023
+b1f90fe0-189d-48d7-bf6e-36cedd22ef39,09-07-2024,Richard Torres,san francisco,Shoes - Apparel,NA,1.0,"Jul 14, 2024"
+0e7c81ad-adcf-48ea-9016-15df8e841ad3,"Oct 14, 2024",Amy White,Los Angeles,TV - Electronics,,3.0,15-10-2024
+c343a87c-5fc4-4af6-b85d-e8eee84347d8,"Aug 30, 2024",Lindsey Martin,Los Angeles,Laptop - Electronics,NA,3.0,
+0f038ff6-bd4a-4e9d-b1e3-c0512a698c5d,2023-07-15,Katelyn Taylor,New York,Shoes - Apparel,1216.54,2.0,"Jul 25, 2023"
+252bb286-97af-43ea-9253-0cd43cad8c70,2023-12-16,Jennifer Acosta,New York,Shirt - Clothing,NA,1.0,
+56c969df-2e17-4f68-9fb8-03e340819612,"Oct 29, 2023",Michael Martin,LA,Laptop - Electronics,1064.08,3.0,
